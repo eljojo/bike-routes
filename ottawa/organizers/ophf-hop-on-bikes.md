@@ -12,7 +12,7 @@ photo_width: 339
 photo_height: 273
 photo_content_type: image/png
 media:
-  - key: k4t3a9cm
+  - key: mweq5rmt
     type: photo
     width: 2410
     height: 830
@@ -20,6 +20,13 @@ media:
 status: published
 created_at: '2026-12-08'
 updated_at: '2026-12-08'
+tagline: Do you remember your first bike?
+tags:
+  - community
+  - social
+  - family-friendly
+  - advocacy
+  - charity
 ---
 
 Do you remember your first bike? The freedom to explore your neighbourhood, the thrill of independence, and the simple joy of being out and about. Through Hop on Bikes, we help tenants living in Ottawa Community Housing (OCH) communities experience that same sense of freedom, mobility, and connection by providing free refurbished bicycles, helmets, lights and locks.
