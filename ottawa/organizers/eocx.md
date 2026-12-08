@@ -16,9 +16,8 @@ media:
 status: published
 created_at: '2026-12-08'
 updated_at: '2026-12-08'
+tagline: All about the Eastern Ontario Cyclocross Series
 ---
-
-Eastern Ontario Cyclocross Series
 
 All cyclocross, all the time. Info and ideas about cyclocross events, racing, rides, skills, equipment, training, embrocation, mud, cowbells, waffles, frites.......
 
