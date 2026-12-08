@@ -22,6 +22,7 @@ media:
 status: published
 created_at: '2026-12-08'
 updated_at: '2026-12-08'
+tagline: Ottawa's premiere bicycle and ski shop.
 ---
 
 The Cyclery has established a reputation for professional service, knowledgeable staff and a full range of quality bikes, clothing and accessories. Located conveniently near the Canal, Carleton University and the Old Ottawa South business district, the Cyclery has become a familiar landmark in the community.
