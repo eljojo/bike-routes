@@ -16,6 +16,12 @@ media:
 status: published
 created_at: '2026-12-08'
 updated_at: '2026-12-08'
+tagline: Practice racing criteriums in a fun, safe, supportive environment.
+tags:
+  - race
+  - social
+  - community
+  - road
 ---
 
 Tuesday Night Crits run May thru August for 17 weeks of fast, fun, and supportive racing, with opportunities for riders of all levels—including dedicated programming for women.
